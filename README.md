@@ -60,6 +60,8 @@ Contains all 16 possible input combinations and their corresponding expected out
 3.2 Clock and Reset Assumptions – Task01_Report
 
 Click here to view the Clock and Reset Report
+https://docs.google.com/document/d/1ayE6hJGJWNsxU5ePHX4fU0WI5wvAQYnrMsS7qbuUQ-w/edit?usp=sharing
+
 
 Documents the observed reset behaviour, clock assumptions, reset timing considerations, and limitations based on the information available in the supplied practice dataset.
 
@@ -67,6 +69,7 @@ Documents the observed reset behaviour, clock assumptions, reset timing consider
 3.3 Validation File
 
 Click here to view the Validation File
+https://docs.google.com/spreadsheets/d/11CCxut8oTdrIBDlEkpH6XLnClZMwv1BsZkwALetLwlk/edit?usp=sharing
 
 Contains the selected validation cases, expected results, observed results, pass/fail status, and supporting evidence. Cases requiring additional specifications or implementation testing are identified accordingly.
 
