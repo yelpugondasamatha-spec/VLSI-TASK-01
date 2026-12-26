@@ -52,6 +52,7 @@ The following three deliverables were prepared as part of Task 01. Each file cov
 3.1 Truth Table – VLSI_Task01_Working
 
 Click here to view the Truth Table
+https://docs.google.com/spreadsheets/d/1teXkDH_FJNWZ9yAztUvU7HseRRgnWnnYnG4L5x1KevU/edit?usp=sharing
 
 Contains all 16 possible input combinations and their corresponding expected output values. It provides the basis for understanding the logic behaviour and deriving the Boolean expression.
 
