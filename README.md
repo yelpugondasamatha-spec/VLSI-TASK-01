@@ -9,8 +9,10 @@ Project: Digital Controller
 Task Number: 01 – Specify Logic
 
 1. Introduction
+
 This README provides an overview of the work completed for Task 01 – Specify Logic as part of the Swynex VLSI Design Internship.
-The main objective of this task was to study the supplied digital controller practice dataset, understand the relationship between the input signals and the expected output, and document the corresponding logic specification.
+
+main objective of this task was to study the supplied digital controller practice dataset, understand the relationship between the input signals and the expected output, and document the corresponding logic specification.
 The work involved preparing a truth table, deriving the Boolean expression, documenting clock and reset assumptions, and recording validation cases.
 2. Source Files Provided
 The following files were provided as part of the internship task and served as references throughout the work.
