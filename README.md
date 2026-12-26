@@ -11,11 +11,11 @@ Task 01 – Specify Logic
 
 Organization: Swynex
 
-##Project: Digital Controller
+Project: Digital Controller
 
-##Task Number: 01 – Specify Logic
+Task Number: 01 – Specify Logic
 
-##1. Introduction
+1. Introduction
 
 This README provides an overview of the work completed for Task 01 – Specify Logic as part of the Swynex VLSI Design Internship.
 
@@ -24,7 +24,7 @@ Main Objective: of this task was to study the supplied digital controller practi
 
 The work involved preparing a truth table, deriving the Boolean expression, documenting clock and reset assumptions, and recording validation cases.
 
-##2. Source Files Provided
+2. Source Files Provided
 
 The following files were provided as part of the internship task and served as references throughout the work.
 
@@ -44,7 +44,7 @@ Describes the fields used in the practice dataset and explains their purpose. It
 Provides the structure for recording validation cases, including test ID, test case, expected result, observed result, pass/fail status, and supporting evidence.
 
 
-##3. Project Deliverables
+3. Project Deliverables
 
 The following three deliverables were prepared as part of Task 01. Each file covers a specific part of the assigned work.
 
@@ -74,7 +74,7 @@ https://docs.google.com/spreadsheets/d/11CCxut8oTdrIBDlEkpH6XLnClZMwv1BsZkwALetL
 Contains the selected validation cases, expected results, observed results, pass/fail status, and supporting evidence. Cases requiring additional specifications or implementation testing are identified accordingly.
 
 
-##4. Tools Used
+4. Tools Used
 
 
 The following tools were used to prepare and organize the deliverables:
@@ -84,7 +84,7 @@ Google Sheets: Used to prepare the truth table and maintain the validation recor
 Google Docs: Used to prepare the technical report and README documentation.
 
 
-##5. Logic Specification
+5. Logic Specification
 
 After reviewing all 16 input combinations in the supplied practice dataset, the following Boolean expression was derived:
 Y = R' · E · A · B
@@ -100,7 +100,7 @@ B – Input B
 The expression indicates that the output becomes HIGH only when Reset is LOW and Enable, Input A, and Input B are all HIGH.
 
 
-##6. Work Process Followed
+6. Work Process Followed
 
 The task was completed through the following steps:
 
@@ -121,7 +121,7 @@ Prepared validation records using the supplied validation template.
 Organized the completed deliverables and documented the work in this README.
 
 
-##7. Assumptions
+7. Assumptions
 
 The following assumptions were considered while preparing the logic specification:
 
@@ -135,7 +135,7 @@ When Reset is LOW (0), the output becomes HIGH only when Enable, Input A, and In
 
 No clock frequency or active clock edge has been assumed because these details were not provided.
 
-##8. Limitations
+8. Limitations
 
 The supplied practice data defines the logical relationship between the inputs and expected output. However, it does not provide information about clock frequency, active clock edge, reset timing, or whether the reset is synchronous or asynchronous.
 
@@ -144,7 +144,7 @@ The expected behaviour for missing or invalid input values is also not defined i
 Therefore, these details have been kept unspecified instead of introducing assumptions that are not supported by the provided files.
 
 
-##9. Validation Note
+9. Validation Note
 Validation records were prepared using the supplied template.
 
 The normal input condition can be checked against the truth table and Boolean expression. However, missing-input and invalid-input cases require additional design specifications before their expected behaviour can be confirmed.
@@ -152,7 +152,7 @@ The normal input condition can be checked against the truth table and Boolean ex
 Only checks supported by available evidence should be marked as passed. Cases that have not been tested are identified accordingly.
 
 
-##10. Conclusion
+10. Conclusion
 
 Task 01 helped establish the basic logic specification for the digital controller using the supplied practice dataset.
 
