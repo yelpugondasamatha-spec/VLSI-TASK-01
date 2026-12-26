@@ -12,12 +12,19 @@ Task Number: 01 – Specify Logic
 
 This README provides an overview of the work completed for Task 01 – Specify Logic as part of the Swynex VLSI Design Internship.
 
-main objective of this task was to study the supplied digital controller practice dataset, understand the relationship between the input signals and the expected output, and document the corresponding logic specification.
+Main Objective: of this task was to study the supplied digital controller practice dataset, understand the relationship between the input signals and the expected output, and document the corresponding logic specification.
+
+
 The work involved preparing a truth table, deriving the Boolean expression, documenting clock and reset assumptions, and recording validation cases.
 2. Source Files Provided
+
 The following files were provided as part of the internship task and served as references throughout the work.
+
+
 2.1 Practice Data – practice-data.csv
 Contains 16 sample records with six fields: case_id, reset, enable, input_a, input_b, and expected_output. It was used to understand the input-output relationship and prepare the truth table.
+
+
 2.2 Data Dictionary – data-dictionary.csv
 Describes the fields used in the practice dataset and explains their purpose. It helped in understanding the meaning of each input and output column.
 2.3 Validation Template – validation-template.csv
